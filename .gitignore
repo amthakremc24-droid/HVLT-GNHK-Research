@@ -1,0 +1,17 @@
+venv/
+*/venv/
+
+saved_models/
+*/saved_models/
+
+*.pth
+*.pt
+*.ckpt
+
+*.mdb
+
+__pycache__/
+*.pyc
+
+output_localisation/
+prediction_outputs/

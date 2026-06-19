@@ -1,0 +1,22 @@
+🔍 Evaluating on: cuda
+📂 Test data: /home/mca/anushri_research_paper/project/gnhk_dataset/test_data/test
+[GNHKTestDataset] /home/mca/anushri_research_paper/project/gnhk_dataset/test_data/test: 8829 word samples
+✅ Loaded: saved_models/hybrid_gnhk/best_accuracy.pth
+
+=================================================================
+  GNHK Handwriting Recognition — Official Test Results
+=================================================================
+  Model                                              CAR      WAR
+  ------------------------------------------------------------
+  VGG+BiLSTM+CTC                                  0.7380   0.5120
+  ResNet+BiLSTM+Attn (paper)                      0.8803   0.7112
+  ------------------------------------------------------------
+  →  TPS+ResNet+GatedCNN+BiLSTM+Attn (Ours)     0.5077   0.3738
+=================================================================
+
+  Δ vs paper baseline:
+    CAR: -37.26%
+    WAR: -33.74%
+
+  Predictions saved → test_predictions.txt
+  Total test words:   8829

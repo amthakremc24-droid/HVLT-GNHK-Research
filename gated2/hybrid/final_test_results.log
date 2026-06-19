@@ -1,0 +1,48 @@
+/home/mca/anushri_research_paper/project/gated2/hybrid/final_test.py:53: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(model_path, map_location=device))
+✅ Loaded weights from: /home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/research_final_v2/best_research_fusion_model.pth
+🚀 Starting Final Test Inference...
+Batch 0/276 | Current Test CAR: 1.0000
+Batch 20/276 | Current Test CAR: 0.9988
+Batch 40/276 | Current Test CAR: 0.9990
+Batch 60/276 | Current Test CAR: 0.9990
+Batch 80/276 | Current Test CAR: 0.9989
+Batch 100/276 | Current Test CAR: 0.9988
+Batch 120/276 | Current Test CAR: 0.9986
+Batch 140/276 | Current Test CAR: 0.9986
+Traceback (most recent call last):
+  File "/home/mca/anushri_research_paper/project/gated2/hybrid/final_test.py", line 83, in <module>
+    main()
+  File "/home/mca/anushri_research_paper/project/gated2/hybrid/final_test.py", line 76, in main
+    final_score = test_inference(model, test_loader, device)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mca/anushri_research_paper/project/gated2/hybrid/final_test.py", line 19, in test_inference
+    for i, (images, labels, _) in enumerate(test_loader):
+  File "/home/mca/anushri_research_paper/project/venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 701, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/home/mca/anushri_research_paper/project/venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1448, in _next_data
+    idx, data = self._get_data()
+                ^^^^^^^^^^^^^^^^
+  File "/home/mca/anushri_research_paper/project/venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1412, in _get_data
+    success, data = self._try_get_data()
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/mca/anushri_research_paper/project/venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1243, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 113, in get
+    if not self._poll(timeout):
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 257, in poll
+    return self._poll(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 440, in _poll
+    r = wait([self], timeout)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 1136, in wait
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

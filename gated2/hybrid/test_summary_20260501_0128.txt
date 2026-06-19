@@ -1,0 +1,5 @@
+--- RESEARCH EVALUATION REPORT ---
+Date: 2026-05-01 01:43:39.016392
+Model: /home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/research_final_v2/best_research_fusion_model.pth
+Final Test CAR: 0.9986 (99.86%)
+----------------------------------

@@ -1,0 +1,7 @@
+Date: Fri May  1 02:43:34 PM IST 2026
+Model: Epoch 2 (best_hvlt_model.pth)
+Dataset: GNHK Test Set (/test_data/test)
+------------------------------------------
+Test CAR: 99.61%
+Test WAR: 95.20%
+==========================================

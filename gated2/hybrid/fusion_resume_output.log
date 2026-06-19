@@ -1,0 +1,318 @@
+nohup: ignoring input
+/home/mca/anushri_research_paper/project/gated2/hybrid/train_fusion_resume.py:15: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  expert_syn.load_state_dict(torch.load("/home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/hybrid_combined4/best_accuracy_80p44.pth", map_location=device))
+/home/mca/anushri_research_paper/project/gated2/hybrid/train_fusion_resume.py:19: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  expert_hw.load_state_dict(torch.load("/home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/hybrid_combined/best_accuracy.pth", map_location=device))
+/home/mca/anushri_research_paper/project/gated2/hybrid/train_fusion_resume.py:24: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  student.load_state_dict(torch.load(os.path.join(save_dir, "fusion_stable_epoch_19.pth"), map_location=device))
+--- Resuming Research Fusion: Epoch 20 to 50 ---
+Epoch [20], Step [0/893] | Loss: 2.6916
+Epoch [20], Step [100/893] | Loss: 0.4013
+Epoch [20], Step [200/893] | Loss: 0.3327
+Epoch [20], Step [300/893] | Loss: 0.3249
+Epoch [20], Step [400/893] | Loss: 0.1710
+Epoch [20], Step [500/893] | Loss: 0.1214
+Epoch [20], Step [600/893] | Loss: 0.2196
+Epoch [20], Step [700/893] | Loss: 0.2940
+Epoch [20], Step [800/893] | Loss: 0.1964
+--- Epoch 20 Saved ---
+Epoch [21], Step [0/893] | Loss: 0.1102
+Epoch [21], Step [100/893] | Loss: 0.1507
+Epoch [21], Step [200/893] | Loss: 0.1765
+Epoch [21], Step [300/893] | Loss: 0.1184
+Epoch [21], Step [400/893] | Loss: 0.0933
+Epoch [21], Step [500/893] | Loss: 0.0733
+Epoch [21], Step [600/893] | Loss: 0.1003
+Epoch [21], Step [700/893] | Loss: 0.0954
+Epoch [21], Step [800/893] | Loss: 0.0811
+--- Epoch 21 Saved ---
+Epoch [22], Step [0/893] | Loss: 0.0752
+Epoch [22], Step [100/893] | Loss: 0.0659
+Epoch [22], Step [200/893] | Loss: 0.0586
+Epoch [22], Step [300/893] | Loss: 0.0542
+Epoch [22], Step [400/893] | Loss: 0.0520
+Epoch [22], Step [500/893] | Loss: 0.0550
+Epoch [22], Step [600/893] | Loss: 0.0861
+Epoch [22], Step [700/893] | Loss: 0.0676
+Epoch [22], Step [800/893] | Loss: 0.0539
+--- Epoch 22 Saved ---
+Epoch [23], Step [0/893] | Loss: 0.0503
+Epoch [23], Step [100/893] | Loss: 0.0406
+Epoch [23], Step [200/893] | Loss: 0.0433
+Epoch [23], Step [300/893] | Loss: 0.0270
+Epoch [23], Step [400/893] | Loss: 0.0263
+Epoch [23], Step [500/893] | Loss: 0.0593
+Epoch [23], Step [600/893] | Loss: 0.0373
+Epoch [23], Step [700/893] | Loss: 0.0428
+Epoch [23], Step [800/893] | Loss: 0.0563
+--- Epoch 23 Saved ---
+Epoch [24], Step [0/893] | Loss: 0.0466
+Epoch [24], Step [100/893] | Loss: 0.0231
+Epoch [24], Step [200/893] | Loss: 0.0179
+Epoch [24], Step [300/893] | Loss: 0.0202
+Epoch [24], Step [400/893] | Loss: 0.0219
+Epoch [24], Step [500/893] | Loss: 0.0473
+Epoch [24], Step [600/893] | Loss: 0.0243
+Epoch [24], Step [700/893] | Loss: 0.0244
+Epoch [24], Step [800/893] | Loss: 0.0227
+--- Epoch 24 Saved ---
+Epoch [25], Step [0/893] | Loss: 0.0363
+Epoch [25], Step [100/893] | Loss: 0.0230
+Epoch [25], Step [200/893] | Loss: 0.0338
+Epoch [25], Step [300/893] | Loss: 0.0481
+Epoch [25], Step [400/893] | Loss: 0.0132
+Epoch [25], Step [500/893] | Loss: 0.0127
+Epoch [25], Step [600/893] | Loss: 0.0108
+Epoch [25], Step [700/893] | Loss: 0.0120
+Epoch [25], Step [800/893] | Loss: 0.0048
+--- Epoch 25 Saved ---
+Epoch [26], Step [0/893] | Loss: 0.0220
+Epoch [26], Step [100/893] | Loss: 0.0626
+Epoch [26], Step [200/893] | Loss: 0.0082
+Epoch [26], Step [300/893] | Loss: 0.0135
+Epoch [26], Step [400/893] | Loss: 0.0147
+Epoch [26], Step [500/893] | Loss: 0.0381
+Epoch [26], Step [600/893] | Loss: 0.0176
+Epoch [26], Step [700/893] | Loss: 0.0044
+Epoch [26], Step [800/893] | Loss: 0.0072
+--- Epoch 26 Saved ---
+Epoch [27], Step [0/893] | Loss: 0.0065
+Epoch [27], Step [100/893] | Loss: 0.0162
+Epoch [27], Step [200/893] | Loss: 0.0105
+Epoch [27], Step [300/893] | Loss: 0.0026
+Epoch [27], Step [400/893] | Loss: 0.0111
+Epoch [27], Step [500/893] | Loss: 0.0080
+Epoch [27], Step [600/893] | Loss: 0.0043
+Epoch [27], Step [700/893] | Loss: 0.0126
+Epoch [27], Step [800/893] | Loss: 0.0126
+--- Epoch 27 Saved ---
+Epoch [28], Step [0/893] | Loss: 0.0050
+Epoch [28], Step [100/893] | Loss: 0.0044
+Epoch [28], Step [200/893] | Loss: 0.0351
+Epoch [28], Step [300/893] | Loss: 0.0128
+Epoch [28], Step [400/893] | Loss: 0.0063
+Epoch [28], Step [500/893] | Loss: 0.0138
+Epoch [28], Step [600/893] | Loss: 0.0054
+Epoch [28], Step [700/893] | Loss: 0.0046
+Epoch [28], Step [800/893] | Loss: 0.0036
+--- Epoch 28 Saved ---
+Epoch [29], Step [0/893] | Loss: 0.0054
+Epoch [29], Step [100/893] | Loss: 0.0022
+Epoch [29], Step [200/893] | Loss: 0.0124
+Epoch [29], Step [300/893] | Loss: 0.0031
+Epoch [29], Step [400/893] | Loss: 0.0024
+Epoch [29], Step [500/893] | Loss: 0.0065
+Epoch [29], Step [600/893] | Loss: 0.0019
+Epoch [29], Step [700/893] | Loss: 0.0245
+Epoch [29], Step [800/893] | Loss: 0.0027
+--- Epoch 29 Saved ---
+Epoch [30], Step [0/893] | Loss: 0.0028
+Epoch [30], Step [100/893] | Loss: 0.0018
+Epoch [30], Step [200/893] | Loss: 0.0046
+Epoch [30], Step [300/893] | Loss: 0.0012
+Epoch [30], Step [400/893] | Loss: 0.0032
+Epoch [30], Step [500/893] | Loss: 0.0031
+Epoch [30], Step [600/893] | Loss: 0.0030
+Epoch [30], Step [700/893] | Loss: 0.0026
+Epoch [30], Step [800/893] | Loss: 0.0012
+--- Epoch 30 Saved ---
+Epoch [31], Step [0/893] | Loss: 0.0027
+Epoch [31], Step [100/893] | Loss: 0.0024
+Epoch [31], Step [200/893] | Loss: 0.0041
+Epoch [31], Step [300/893] | Loss: 0.0080
+Epoch [31], Step [400/893] | Loss: 0.0022
+Epoch [31], Step [500/893] | Loss: 0.0023
+Epoch [31], Step [600/893] | Loss: 0.0011
+Epoch [31], Step [700/893] | Loss: 0.0013
+Epoch [31], Step [800/893] | Loss: 0.0155
+--- Epoch 31 Saved ---
+Epoch [32], Step [0/893] | Loss: 0.0022
+Epoch [32], Step [100/893] | Loss: 0.0057
+Epoch [32], Step [200/893] | Loss: 0.0011
+Epoch [32], Step [300/893] | Loss: 0.0030
+Epoch [32], Step [400/893] | Loss: 0.0084
+Epoch [32], Step [500/893] | Loss: 0.0052
+Epoch [32], Step [600/893] | Loss: 0.0011
+Epoch [32], Step [700/893] | Loss: 0.0007
+Epoch [32], Step [800/893] | Loss: 0.0123
+--- Epoch 32 Saved ---
+Epoch [33], Step [0/893] | Loss: 0.0002
+Epoch [33], Step [100/893] | Loss: 0.0007
+Epoch [33], Step [200/893] | Loss: 0.0018
+Epoch [33], Step [300/893] | Loss: 0.0008
+Epoch [33], Step [400/893] | Loss: 0.0048
+Epoch [33], Step [500/893] | Loss: 0.0026
+Epoch [33], Step [600/893] | Loss: 0.0017
+Epoch [33], Step [700/893] | Loss: 0.0008
+Epoch [33], Step [800/893] | Loss: 0.0015
+--- Epoch 33 Saved ---
+Epoch [34], Step [0/893] | Loss: 0.0013
+Epoch [34], Step [100/893] | Loss: 0.0011
+Epoch [34], Step [200/893] | Loss: 0.0013
+Epoch [34], Step [300/893] | Loss: 0.0238
+Epoch [34], Step [400/893] | Loss: 0.0006
+Epoch [34], Step [500/893] | Loss: 0.0004
+Epoch [34], Step [600/893] | Loss: 0.0024
+Epoch [34], Step [700/893] | Loss: 0.0012
+Epoch [34], Step [800/893] | Loss: 0.0005
+--- Epoch 34 Saved ---
+Epoch [35], Step [0/893] | Loss: 0.0048
+Epoch [35], Step [100/893] | Loss: 0.0029
+Epoch [35], Step [200/893] | Loss: 0.0004
+Epoch [35], Step [300/893] | Loss: 0.0047
+Epoch [35], Step [400/893] | Loss: 0.0011
+Epoch [35], Step [500/893] | Loss: 0.0006
+Epoch [35], Step [600/893] | Loss: 0.0006
+Epoch [35], Step [700/893] | Loss: 0.0009
+Epoch [35], Step [800/893] | Loss: 0.0005
+--- Epoch 35 Saved ---
+Epoch [36], Step [0/893] | Loss: 0.0002
+Epoch [36], Step [100/893] | Loss: 0.0025
+Epoch [36], Step [200/893] | Loss: 0.0050
+Epoch [36], Step [300/893] | Loss: 0.0006
+Epoch [36], Step [400/893] | Loss: 0.0007
+Epoch [36], Step [500/893] | Loss: 0.0015
+Epoch [36], Step [600/893] | Loss: 0.0004
+Epoch [36], Step [700/893] | Loss: 0.0004
+Epoch [36], Step [800/893] | Loss: 0.0127
+--- Epoch 36 Saved ---
+Epoch [37], Step [0/893] | Loss: 0.0009
+Epoch [37], Step [100/893] | Loss: 0.0004
+Epoch [37], Step [200/893] | Loss: 0.0005
+Epoch [37], Step [300/893] | Loss: 0.0002
+Epoch [37], Step [400/893] | Loss: 0.0003
+Epoch [37], Step [500/893] | Loss: 0.0003
+Epoch [37], Step [600/893] | Loss: 0.0009
+Epoch [37], Step [700/893] | Loss: 0.0012
+Epoch [37], Step [800/893] | Loss: 0.0003
+--- Epoch 37 Saved ---
+Epoch [38], Step [0/893] | Loss: 0.0005
+Epoch [38], Step [100/893] | Loss: 0.0005
+Epoch [38], Step [200/893] | Loss: 0.0042
+Epoch [38], Step [300/893] | Loss: 0.0008
+Epoch [38], Step [400/893] | Loss: 0.0034
+Epoch [38], Step [500/893] | Loss: 0.0005
+Epoch [38], Step [600/893] | Loss: 0.0002
+Epoch [38], Step [700/893] | Loss: 0.0006
+Epoch [38], Step [800/893] | Loss: 0.0005
+--- Epoch 38 Saved ---
+Epoch [39], Step [0/893] | Loss: 0.0028
+Epoch [39], Step [100/893] | Loss: 0.0001
+Epoch [39], Step [200/893] | Loss: 0.0002
+Epoch [39], Step [300/893] | Loss: 0.0001
+Epoch [39], Step [400/893] | Loss: 0.0029
+Epoch [39], Step [500/893] | Loss: 0.0009
+Epoch [39], Step [600/893] | Loss: 0.0006
+Epoch [39], Step [700/893] | Loss: 0.0005
+Epoch [39], Step [800/893] | Loss: 0.0001
+--- Epoch 39 Saved ---
+Epoch [40], Step [0/893] | Loss: 0.0002
+Epoch [40], Step [100/893] | Loss: 0.0005
+Epoch [40], Step [200/893] | Loss: 0.0009
+Epoch [40], Step [300/893] | Loss: 0.0003
+Epoch [40], Step [400/893] | Loss: 0.0001
+Epoch [40], Step [500/893] | Loss: 0.0001
+Epoch [40], Step [600/893] | Loss: 0.0002
+Epoch [40], Step [700/893] | Loss: 0.0003
+Epoch [40], Step [800/893] | Loss: 0.0003
+--- Epoch 40 Saved ---
+Epoch [41], Step [0/893] | Loss: 0.0001
+Epoch [41], Step [100/893] | Loss: 0.0002
+Epoch [41], Step [200/893] | Loss: 0.0005
+Epoch [41], Step [300/893] | Loss: 0.0013
+Epoch [41], Step [400/893] | Loss: 0.0002
+Epoch [41], Step [500/893] | Loss: 0.0011
+Epoch [41], Step [600/893] | Loss: 0.0007
+Epoch [41], Step [700/893] | Loss: 0.0005
+Epoch [41], Step [800/893] | Loss: 0.0000
+--- Epoch 41 Saved ---
+Epoch [42], Step [0/893] | Loss: 0.0002
+Epoch [42], Step [100/893] | Loss: 0.0106
+Epoch [42], Step [200/893] | Loss: 0.0000
+Epoch [42], Step [300/893] | Loss: 0.0003
+Epoch [42], Step [400/893] | Loss: 0.0002
+Epoch [42], Step [500/893] | Loss: 0.0003
+Epoch [42], Step [600/893] | Loss: 0.0010
+Epoch [42], Step [700/893] | Loss: 0.0002
+Epoch [42], Step [800/893] | Loss: 0.0001
+--- Epoch 42 Saved ---
+Epoch [43], Step [0/893] | Loss: 0.0002
+Epoch [43], Step [100/893] | Loss: 0.0000
+Epoch [43], Step [200/893] | Loss: 0.0005
+Epoch [43], Step [300/893] | Loss: 0.0132
+Epoch [43], Step [400/893] | Loss: 0.0000
+Epoch [43], Step [500/893] | Loss: 0.0001
+Epoch [43], Step [600/893] | Loss: 0.0002
+Epoch [43], Step [700/893] | Loss: 0.0117
+Epoch [43], Step [800/893] | Loss: 0.0003
+--- Epoch 43 Saved ---
+Epoch [44], Step [0/893] | Loss: 0.0001
+Epoch [44], Step [100/893] | Loss: 0.0001
+Epoch [44], Step [200/893] | Loss: 0.0002
+Epoch [44], Step [300/893] | Loss: 0.0035
+Epoch [44], Step [400/893] | Loss: 0.0001
+Epoch [44], Step [500/893] | Loss: 0.0001
+Epoch [44], Step [600/893] | Loss: 0.0002
+Epoch [44], Step [700/893] | Loss: 0.0002
+Epoch [44], Step [800/893] | Loss: 0.0001
+--- Epoch 44 Saved ---
+Epoch [45], Step [0/893] | Loss: 0.0001
+Epoch [45], Step [100/893] | Loss: 0.0004
+Epoch [45], Step [200/893] | Loss: 0.0003
+Epoch [45], Step [300/893] | Loss: 0.0001
+Epoch [45], Step [400/893] | Loss: 0.0008
+Epoch [45], Step [500/893] | Loss: 0.0001
+Epoch [45], Step [600/893] | Loss: 0.0002
+Epoch [45], Step [700/893] | Loss: 0.0001
+Epoch [45], Step [800/893] | Loss: 0.0000
+--- Epoch 45 Saved ---
+Epoch [46], Step [0/893] | Loss: 0.0000
+Epoch [46], Step [100/893] | Loss: 0.0001
+Epoch [46], Step [200/893] | Loss: 0.0002
+Epoch [46], Step [300/893] | Loss: 0.0000
+Epoch [46], Step [400/893] | Loss: 0.0001
+Epoch [46], Step [500/893] | Loss: 0.0000
+Epoch [46], Step [600/893] | Loss: 0.0000
+Epoch [46], Step [700/893] | Loss: 0.0001
+Epoch [46], Step [800/893] | Loss: 0.0000
+--- Epoch 46 Saved ---
+Epoch [47], Step [0/893] | Loss: 0.0001
+Epoch [47], Step [100/893] | Loss: 0.0001
+Epoch [47], Step [200/893] | Loss: 0.0016
+Epoch [47], Step [300/893] | Loss: 0.0000
+Epoch [47], Step [400/893] | Loss: 0.0001
+Epoch [47], Step [500/893] | Loss: 0.0001
+Epoch [47], Step [600/893] | Loss: 0.0001
+Epoch [47], Step [700/893] | Loss: 0.0001
+Epoch [47], Step [800/893] | Loss: 0.0000
+--- Epoch 47 Saved ---
+Epoch [48], Step [0/893] | Loss: 0.0073
+Epoch [48], Step [100/893] | Loss: 0.0000
+Epoch [48], Step [200/893] | Loss: 0.0000
+Epoch [48], Step [300/893] | Loss: 0.0001
+Epoch [48], Step [400/893] | Loss: 0.0000
+Epoch [48], Step [500/893] | Loss: 0.0000
+Epoch [48], Step [600/893] | Loss: 0.0000
+Epoch [48], Step [700/893] | Loss: 0.0008
+Epoch [48], Step [800/893] | Loss: 0.0001
+--- Epoch 48 Saved ---
+Epoch [49], Step [0/893] | Loss: 0.0003
+Epoch [49], Step [100/893] | Loss: 0.0000
+Epoch [49], Step [200/893] | Loss: 0.0000
+Epoch [49], Step [300/893] | Loss: 0.0001
+Epoch [49], Step [400/893] | Loss: 0.0000
+Epoch [49], Step [500/893] | Loss: 0.0001
+Epoch [49], Step [600/893] | Loss: 0.0000
+Epoch [49], Step [700/893] | Loss: 0.0000
+Epoch [49], Step [800/893] | Loss: 0.0000
+--- Epoch 49 Saved ---
+Epoch [50], Step [0/893] | Loss: 0.0000
+Epoch [50], Step [100/893] | Loss: 0.0000
+Epoch [50], Step [200/893] | Loss: 0.0000
+Epoch [50], Step [300/893] | Loss: 0.0000
+Epoch [50], Step [400/893] | Loss: 0.0002
+Epoch [50], Step [500/893] | Loss: 0.0001
+Epoch [50], Step [600/893] | Loss: 0.0000
+Epoch [50], Step [700/893] | Loss: 0.0001
+Epoch [50], Step [800/893] | Loss: 0.0001
+--- Epoch 50 Saved ---

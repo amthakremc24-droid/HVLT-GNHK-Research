@@ -1,0 +1,20 @@
+✅ Loaded weights from: /home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/research_final_v2/best_research_fusion_model.pth
+🚀 Starting Final Test Inference...
+Batch 0/276 | Current Test CAR: 1.0000
+Batch 20/276 | Current Test CAR: 0.9988
+Batch 40/276 | Current Test CAR: 0.9990
+Batch 60/276 | Current Test CAR: 0.9990
+Batch 80/276 | Current Test CAR: 0.9989
+Batch 100/276 | Current Test CAR: 0.9988
+Batch 120/276 | Current Test CAR: 0.9986
+Batch 140/276 | Current Test CAR: 0.9986
+Batch 160/276 | Current Test CAR: 0.9985
+Batch 180/276 | Current Test CAR: 0.9986
+Batch 200/276 | Current Test CAR: 0.9985
+Batch 220/276 | Current Test CAR: 0.9984
+Batch 240/276 | Current Test CAR: 0.9983
+Batch 260/276 | Current Test CAR: 0.9983
+
+========================================
+📊 FINAL TEST CAR (GNHK TEST SET): 0.9983
+========================================

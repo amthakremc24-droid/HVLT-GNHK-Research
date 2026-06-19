@@ -1,0 +1,340 @@
+nohup: ignoring input
+/home/mca/anushri_research_paper/project/gated2/hybrid/train_fusion_resume.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  expert_syn.load_state_dict(torch.load("/home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/hybrid_combined4/best_accuracy_80p44.pth", map_location=device))
+/home/mca/anushri_research_paper/project/gated2/hybrid/train_fusion_resume.py:108: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  expert_hw.load_state_dict(torch.load("/home/mca/anushri_research_paper/project/gated2/hybrid/saved_models/hybrid_combined/best_accuracy.pth", map_location=device))
+/home/mca/anushri_research_paper/project/gated2/hybrid/train_fusion_resume.py:113: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  student.load_state_dict(torch.load(os.path.join(save_dir, "fusion_stable_epoch_19.pth"), map_location=device))
+--- Resuming Fusion Training | Target: Epoch 50 ---
+Epoch [20], Step [0/893] | Loss: 2.8084
+Epoch [20], Step [100/893] | Loss: 0.4100
+Epoch [20], Step [200/893] | Loss: 0.3331
+Epoch [20], Step [300/893] | Loss: 0.3001
+Epoch [20], Step [400/893] | Loss: 0.3101
+Epoch [20], Step [500/893] | Loss: 0.2687
+Epoch [20], Step [600/893] | Loss: 0.2338
+Epoch [20], Step [700/893] | Loss: 0.1945
+Epoch [20], Step [800/893] | Loss: 0.1770
+🏆 EPOCH 20 COMPLETED | Avg Loss: 0.2976 | VAL CAR: 0.9736
+⭐ New Best Model Saved with CAR: 0.9736
+Epoch [21], Step [0/893] | Loss: 0.1667
+Epoch [21], Step [100/893] | Loss: 0.1502
+Epoch [21], Step [200/893] | Loss: 0.2614
+Epoch [21], Step [300/893] | Loss: 0.1657
+Epoch [21], Step [400/893] | Loss: 0.1469
+Epoch [21], Step [500/893] | Loss: 0.1046
+Epoch [21], Step [600/893] | Loss: 0.1260
+Epoch [21], Step [700/893] | Loss: 0.1307
+Epoch [21], Step [800/893] | Loss: 0.0905
+🏆 EPOCH 21 COMPLETED | Avg Loss: 0.1209 | VAL CAR: 0.9874
+⭐ New Best Model Saved with CAR: 0.9874
+Epoch [22], Step [0/893] | Loss: 0.1541
+Epoch [22], Step [100/893] | Loss: 0.0774
+Epoch [22], Step [200/893] | Loss: 0.0331
+Epoch [22], Step [300/893] | Loss: 0.0661
+Epoch [22], Step [400/893] | Loss: 0.0528
+Epoch [22], Step [500/893] | Loss: 0.0871
+Epoch [22], Step [600/893] | Loss: 0.0490
+Epoch [22], Step [700/893] | Loss: 0.0261
+Epoch [22], Step [800/893] | Loss: 0.1240
+🏆 EPOCH 22 COMPLETED | Avg Loss: 0.0719 | VAL CAR: 0.9933
+⭐ New Best Model Saved with CAR: 0.9933
+Epoch [23], Step [0/893] | Loss: 0.0816
+Epoch [23], Step [100/893] | Loss: 0.0538
+Epoch [23], Step [200/893] | Loss: 0.0430
+Epoch [23], Step [300/893] | Loss: 0.0577
+Epoch [23], Step [400/893] | Loss: 0.0387
+Epoch [23], Step [500/893] | Loss: 0.0805
+Epoch [23], Step [600/893] | Loss: 0.0136
+Epoch [23], Step [700/893] | Loss: 0.0985
+Epoch [23], Step [800/893] | Loss: 0.0156
+🏆 EPOCH 23 COMPLETED | Avg Loss: 0.0467 | VAL CAR: 0.9959
+⭐ New Best Model Saved with CAR: 0.9959
+Epoch [24], Step [0/893] | Loss: 0.0380
+Epoch [24], Step [100/893] | Loss: 0.0600
+Epoch [24], Step [200/893] | Loss: 0.0247
+Epoch [24], Step [300/893] | Loss: 0.0197
+Epoch [24], Step [400/893] | Loss: 0.0376
+Epoch [24], Step [500/893] | Loss: 0.0154
+Epoch [24], Step [600/893] | Loss: 0.0180
+Epoch [24], Step [700/893] | Loss: 0.0371
+Epoch [24], Step [800/893] | Loss: 0.0143
+🏆 EPOCH 24 COMPLETED | Avg Loss: 0.0321 | VAL CAR: 0.9965
+⭐ New Best Model Saved with CAR: 0.9965
+Epoch [25], Step [0/893] | Loss: 0.0259
+Epoch [25], Step [100/893] | Loss: 0.0360
+Epoch [25], Step [200/893] | Loss: 0.0111
+Epoch [25], Step [300/893] | Loss: 0.0344
+Epoch [25], Step [400/893] | Loss: 0.0146
+Epoch [25], Step [500/893] | Loss: 0.0365
+Epoch [25], Step [600/893] | Loss: 0.0400
+Epoch [25], Step [700/893] | Loss: 0.0735
+Epoch [25], Step [800/893] | Loss: 0.0278
+🏆 EPOCH 25 COMPLETED | Avg Loss: 0.0228 | VAL CAR: 0.9972
+⭐ New Best Model Saved with CAR: 0.9972
+Epoch [26], Step [0/893] | Loss: 0.0157
+Epoch [26], Step [100/893] | Loss: 0.0281
+Epoch [26], Step [200/893] | Loss: 0.0130
+Epoch [26], Step [300/893] | Loss: 0.0108
+Epoch [26], Step [400/893] | Loss: 0.0066
+Epoch [26], Step [500/893] | Loss: 0.0284
+Epoch [26], Step [600/893] | Loss: 0.0068
+Epoch [26], Step [700/893] | Loss: 0.0188
+Epoch [26], Step [800/893] | Loss: 0.0326
+🏆 EPOCH 26 COMPLETED | Avg Loss: 0.0171 | VAL CAR: 0.9984
+⭐ New Best Model Saved with CAR: 0.9984
+Epoch [27], Step [0/893] | Loss: 0.0046
+Epoch [27], Step [100/893] | Loss: 0.0048
+Epoch [27], Step [200/893] | Loss: 0.0185
+Epoch [27], Step [300/893] | Loss: 0.0186
+Epoch [27], Step [400/893] | Loss: 0.0257
+Epoch [27], Step [500/893] | Loss: 0.0123
+Epoch [27], Step [600/893] | Loss: 0.0047
+Epoch [27], Step [700/893] | Loss: 0.0119
+Epoch [27], Step [800/893] | Loss: 0.0198
+🏆 EPOCH 27 COMPLETED | Avg Loss: 0.0127 | VAL CAR: 0.9986
+⭐ New Best Model Saved with CAR: 0.9986
+Epoch [28], Step [0/893] | Loss: 0.0085
+Epoch [28], Step [100/893] | Loss: 0.0246
+Epoch [28], Step [200/893] | Loss: 0.0031
+Epoch [28], Step [300/893] | Loss: 0.0122
+Epoch [28], Step [400/893] | Loss: 0.0166
+Epoch [28], Step [500/893] | Loss: 0.0110
+Epoch [28], Step [600/893] | Loss: 0.0201
+Epoch [28], Step [700/893] | Loss: 0.0039
+Epoch [28], Step [800/893] | Loss: 0.0033
+🏆 EPOCH 28 COMPLETED | Avg Loss: 0.0099 | VAL CAR: 0.9988
+⭐ New Best Model Saved with CAR: 0.9988
+Epoch [29], Step [0/893] | Loss: 0.0017
+Epoch [29], Step [100/893] | Loss: 0.0036
+Epoch [29], Step [200/893] | Loss: 0.0102
+Epoch [29], Step [300/893] | Loss: 0.0085
+Epoch [29], Step [400/893] | Loss: 0.0152
+Epoch [29], Step [500/893] | Loss: 0.0042
+Epoch [29], Step [600/893] | Loss: 0.0008
+Epoch [29], Step [700/893] | Loss: 0.0063
+Epoch [29], Step [800/893] | Loss: 0.0179
+🏆 EPOCH 29 COMPLETED | Avg Loss: 0.0073 | VAL CAR: 0.9987
+Epoch [30], Step [0/893] | Loss: 0.0068
+Epoch [30], Step [100/893] | Loss: 0.0017
+Epoch [30], Step [200/893] | Loss: 0.0058
+Epoch [30], Step [300/893] | Loss: 0.0058
+Epoch [30], Step [400/893] | Loss: 0.0028
+Epoch [30], Step [500/893] | Loss: 0.0024
+Epoch [30], Step [600/893] | Loss: 0.0009
+Epoch [30], Step [700/893] | Loss: 0.0016
+Epoch [30], Step [800/893] | Loss: 0.0087
+🏆 EPOCH 30 COMPLETED | Avg Loss: 0.0058 | VAL CAR: 0.9990
+⭐ New Best Model Saved with CAR: 0.9990
+Epoch [31], Step [0/893] | Loss: 0.0017
+Epoch [31], Step [100/893] | Loss: 0.0077
+Epoch [31], Step [200/893] | Loss: 0.0019
+Epoch [31], Step [300/893] | Loss: 0.0106
+Epoch [31], Step [400/893] | Loss: 0.0023
+Epoch [31], Step [500/893] | Loss: 0.0026
+Epoch [31], Step [600/893] | Loss: 0.0030
+Epoch [31], Step [700/893] | Loss: 0.0141
+Epoch [31], Step [800/893] | Loss: 0.0020
+🏆 EPOCH 31 COMPLETED | Avg Loss: 0.0048 | VAL CAR: 0.9993
+⭐ New Best Model Saved with CAR: 0.9993
+Epoch [32], Step [0/893] | Loss: 0.0059
+Epoch [32], Step [100/893] | Loss: 0.0035
+Epoch [32], Step [200/893] | Loss: 0.0023
+Epoch [32], Step [300/893] | Loss: 0.0016
+Epoch [32], Step [400/893] | Loss: 0.0011
+Epoch [32], Step [500/893] | Loss: 0.0057
+Epoch [32], Step [600/893] | Loss: 0.0017
+Epoch [32], Step [700/893] | Loss: 0.0039
+Epoch [32], Step [800/893] | Loss: 0.0041
+🏆 EPOCH 32 COMPLETED | Avg Loss: 0.0041 | VAL CAR: 0.9995
+⭐ New Best Model Saved with CAR: 0.9995
+Epoch [33], Step [0/893] | Loss: 0.0006
+Epoch [33], Step [100/893] | Loss: 0.0031
+Epoch [33], Step [200/893] | Loss: 0.0023
+Epoch [33], Step [300/893] | Loss: 0.0013
+Epoch [33], Step [400/893] | Loss: 0.0011
+Epoch [33], Step [500/893] | Loss: 0.0044
+Epoch [33], Step [600/893] | Loss: 0.0133
+Epoch [33], Step [700/893] | Loss: 0.0016
+Epoch [33], Step [800/893] | Loss: 0.0032
+🏆 EPOCH 33 COMPLETED | Avg Loss: 0.0031 | VAL CAR: 0.9995
+⭐ New Best Model Saved with CAR: 0.9995
+Epoch [34], Step [0/893] | Loss: 0.0018
+Epoch [34], Step [100/893] | Loss: 0.0043
+Epoch [34], Step [200/893] | Loss: 0.0010
+Epoch [34], Step [300/893] | Loss: 0.0032
+Epoch [34], Step [400/893] | Loss: 0.0009
+Epoch [34], Step [500/893] | Loss: 0.0058
+Epoch [34], Step [600/893] | Loss: 0.0034
+Epoch [34], Step [700/893] | Loss: 0.0021
+Epoch [34], Step [800/893] | Loss: 0.0028
+🏆 EPOCH 34 COMPLETED | Avg Loss: 0.0027 | VAL CAR: 0.9996
+⭐ New Best Model Saved with CAR: 0.9996
+Epoch [35], Step [0/893] | Loss: 0.0015
+Epoch [35], Step [100/893] | Loss: 0.0050
+Epoch [35], Step [200/893] | Loss: 0.0012
+Epoch [35], Step [300/893] | Loss: 0.0005
+Epoch [35], Step [400/893] | Loss: 0.0083
+Epoch [35], Step [500/893] | Loss: 0.0004
+Epoch [35], Step [600/893] | Loss: 0.0030
+Epoch [35], Step [700/893] | Loss: 0.0004
+Epoch [35], Step [800/893] | Loss: 0.0006
+🏆 EPOCH 35 COMPLETED | Avg Loss: 0.0023 | VAL CAR: 0.9996
+⭐ New Best Model Saved with CAR: 0.9996
+Epoch [36], Step [0/893] | Loss: 0.0008
+Epoch [36], Step [100/893] | Loss: 0.0066
+Epoch [36], Step [200/893] | Loss: 0.0009
+Epoch [36], Step [300/893] | Loss: 0.0050
+Epoch [36], Step [400/893] | Loss: 0.0002
+Epoch [36], Step [500/893] | Loss: 0.0006
+Epoch [36], Step [600/893] | Loss: 0.0019
+Epoch [36], Step [700/893] | Loss: 0.0022
+Epoch [36], Step [800/893] | Loss: 0.0007
+🏆 EPOCH 36 COMPLETED | Avg Loss: 0.0017 | VAL CAR: 0.9997
+⭐ New Best Model Saved with CAR: 0.9997
+Epoch [37], Step [0/893] | Loss: 0.0010
+Epoch [37], Step [100/893] | Loss: 0.0004
+Epoch [37], Step [200/893] | Loss: 0.0020
+Epoch [37], Step [300/893] | Loss: 0.0008
+Epoch [37], Step [400/893] | Loss: 0.0031
+Epoch [37], Step [500/893] | Loss: 0.0003
+Epoch [37], Step [600/893] | Loss: 0.0002
+Epoch [37], Step [700/893] | Loss: 0.0003
+Epoch [37], Step [800/893] | Loss: 0.0004
+🏆 EPOCH 37 COMPLETED | Avg Loss: 0.0015 | VAL CAR: 0.9996
+Epoch [38], Step [0/893] | Loss: 0.0003
+Epoch [38], Step [100/893] | Loss: 0.0005
+Epoch [38], Step [200/893] | Loss: 0.0005
+Epoch [38], Step [300/893] | Loss: 0.0004
+Epoch [38], Step [400/893] | Loss: 0.0097
+Epoch [38], Step [500/893] | Loss: 0.0003
+Epoch [38], Step [600/893] | Loss: 0.0042
+Epoch [38], Step [700/893] | Loss: 0.0002
+Epoch [38], Step [800/893] | Loss: 0.0007
+🏆 EPOCH 38 COMPLETED | Avg Loss: 0.0013 | VAL CAR: 0.9998
+⭐ New Best Model Saved with CAR: 0.9998
+Epoch [39], Step [0/893] | Loss: 0.0014
+Epoch [39], Step [100/893] | Loss: 0.0007
+Epoch [39], Step [200/893] | Loss: 0.0008
+Epoch [39], Step [300/893] | Loss: 0.0003
+Epoch [39], Step [400/893] | Loss: 0.0001
+Epoch [39], Step [500/893] | Loss: 0.0004
+Epoch [39], Step [600/893] | Loss: 0.0004
+Epoch [39], Step [700/893] | Loss: 0.0006
+Epoch [39], Step [800/893] | Loss: 0.0003
+🏆 EPOCH 39 COMPLETED | Avg Loss: 0.0014 | VAL CAR: 0.9997
+Epoch [40], Step [0/893] | Loss: 0.0002
+Epoch [40], Step [100/893] | Loss: 0.0002
+Epoch [40], Step [200/893] | Loss: 0.0004
+Epoch [40], Step [300/893] | Loss: 0.0001
+Epoch [40], Step [400/893] | Loss: 0.0001
+Epoch [40], Step [500/893] | Loss: 0.0002
+Epoch [40], Step [600/893] | Loss: 0.0002
+Epoch [40], Step [700/893] | Loss: 0.0011
+Epoch [40], Step [800/893] | Loss: 0.0000
+🏆 EPOCH 40 COMPLETED | Avg Loss: 0.0009 | VAL CAR: 0.9998
+Epoch [41], Step [0/893] | Loss: 0.0002
+Epoch [41], Step [100/893] | Loss: 0.0005
+Epoch [41], Step [200/893] | Loss: 0.0006
+Epoch [41], Step [300/893] | Loss: 0.0117
+Epoch [41], Step [400/893] | Loss: 0.0001
+Epoch [41], Step [500/893] | Loss: 0.0006
+Epoch [41], Step [600/893] | Loss: 0.0003
+Epoch [41], Step [700/893] | Loss: 0.0001
+Epoch [41], Step [800/893] | Loss: 0.0002
+🏆 EPOCH 41 COMPLETED | Avg Loss: 0.0010 | VAL CAR: 0.9998
+⭐ New Best Model Saved with CAR: 0.9998
+Epoch [42], Step [0/893] | Loss: 0.0002
+Epoch [42], Step [100/893] | Loss: 0.0001
+Epoch [42], Step [200/893] | Loss: 0.0004
+Epoch [42], Step [300/893] | Loss: 0.0002
+Epoch [42], Step [400/893] | Loss: 0.0006
+Epoch [42], Step [500/893] | Loss: 0.0016
+Epoch [42], Step [600/893] | Loss: 0.0004
+Epoch [42], Step [700/893] | Loss: 0.0001
+Epoch [42], Step [800/893] | Loss: 0.0083
+🏆 EPOCH 42 COMPLETED | Avg Loss: 0.0007 | VAL CAR: 0.9998
+Epoch [43], Step [0/893] | Loss: 0.0003
+Epoch [43], Step [100/893] | Loss: 0.0002
+Epoch [43], Step [200/893] | Loss: 0.0001
+Epoch [43], Step [300/893] | Loss: 0.0008
+Epoch [43], Step [400/893] | Loss: 0.0001
+Epoch [43], Step [500/893] | Loss: 0.0001
+Epoch [43], Step [600/893] | Loss: 0.0004
+Epoch [43], Step [700/893] | Loss: 0.0001
+Epoch [43], Step [800/893] | Loss: 0.0008
+🏆 EPOCH 43 COMPLETED | Avg Loss: 0.0008 | VAL CAR: 0.9998
+Epoch [44], Step [0/893] | Loss: 0.0001
+Epoch [44], Step [100/893] | Loss: 0.0003
+Epoch [44], Step [200/893] | Loss: 0.0000
+Epoch [44], Step [300/893] | Loss: 0.0000
+Epoch [44], Step [400/893] | Loss: 0.0017
+Epoch [44], Step [500/893] | Loss: 0.0001
+Epoch [44], Step [600/893] | Loss: 0.0001
+Epoch [44], Step [700/893] | Loss: 0.0002
+Epoch [44], Step [800/893] | Loss: 0.0001
+🏆 EPOCH 44 COMPLETED | Avg Loss: 0.0006 | VAL CAR: 0.9998
+Epoch [45], Step [0/893] | Loss: 0.0001
+Epoch [45], Step [100/893] | Loss: 0.0001
+Epoch [45], Step [200/893] | Loss: 0.0001
+Epoch [45], Step [300/893] | Loss: 0.0000
+Epoch [45], Step [400/893] | Loss: 0.0003
+Epoch [45], Step [500/893] | Loss: 0.0000
+Epoch [45], Step [600/893] | Loss: 0.0056
+Epoch [45], Step [700/893] | Loss: 0.0000
+Epoch [45], Step [800/893] | Loss: 0.0008
+🏆 EPOCH 45 COMPLETED | Avg Loss: 0.0004 | VAL CAR: 0.9998
+Epoch [46], Step [0/893] | Loss: 0.0004
+Epoch [46], Step [100/893] | Loss: 0.0004
+Epoch [46], Step [200/893] | Loss: 0.0030
+Epoch [46], Step [300/893] | Loss: 0.0009
+Epoch [46], Step [400/893] | Loss: 0.0001
+Epoch [46], Step [500/893] | Loss: 0.0000
+Epoch [46], Step [600/893] | Loss: 0.0000
+Epoch [46], Step [700/893] | Loss: 0.0000
+Epoch [46], Step [800/893] | Loss: 0.0010
+🏆 EPOCH 46 COMPLETED | Avg Loss: 0.0005 | VAL CAR: 0.9998
+⭐ New Best Model Saved with CAR: 0.9998
+Epoch [47], Step [0/893] | Loss: 0.0001
+Epoch [47], Step [100/893] | Loss: 0.0007
+Epoch [47], Step [200/893] | Loss: 0.0000
+Epoch [47], Step [300/893] | Loss: 0.0060
+Epoch [47], Step [400/893] | Loss: 0.0000
+Epoch [47], Step [500/893] | Loss: 0.0001
+Epoch [47], Step [600/893] | Loss: 0.0001
+Epoch [47], Step [700/893] | Loss: 0.0002
+Epoch [47], Step [800/893] | Loss: 0.0001
+🏆 EPOCH 47 COMPLETED | Avg Loss: 0.0006 | VAL CAR: 0.9999
+⭐ New Best Model Saved with CAR: 0.9999
+Epoch [48], Step [0/893] | Loss: 0.0001
+Epoch [48], Step [100/893] | Loss: 0.0001
+Epoch [48], Step [200/893] | Loss: 0.0000
+Epoch [48], Step [300/893] | Loss: 0.0001
+Epoch [48], Step [400/893] | Loss: 0.0000
+Epoch [48], Step [500/893] | Loss: 0.0110
+Epoch [48], Step [600/893] | Loss: 0.0000
+Epoch [48], Step [700/893] | Loss: 0.0000
+Epoch [48], Step [800/893] | Loss: 0.0001
+🏆 EPOCH 48 COMPLETED | Avg Loss: 0.0006 | VAL CAR: 0.9998
+Epoch [49], Step [0/893] | Loss: 0.0003
+Epoch [49], Step [100/893] | Loss: 0.0000
+Epoch [49], Step [200/893] | Loss: 0.0001
+Epoch [49], Step [300/893] | Loss: 0.0000
+Epoch [49], Step [400/893] | Loss: 0.0021
+Epoch [49], Step [500/893] | Loss: 0.0000
+Epoch [49], Step [600/893] | Loss: 0.0001
+Epoch [49], Step [700/893] | Loss: 0.0001
+Epoch [49], Step [800/893] | Loss: 0.0000
+🏆 EPOCH 49 COMPLETED | Avg Loss: 0.0004 | VAL CAR: 0.9999
+⭐ New Best Model Saved with CAR: 0.9999
+Epoch [50], Step [0/893] | Loss: 0.0000
+Epoch [50], Step [100/893] | Loss: 0.0000
+Epoch [50], Step [200/893] | Loss: 0.0000
+Epoch [50], Step [300/893] | Loss: 0.0155
+Epoch [50], Step [400/893] | Loss: 0.0003
+Epoch [50], Step [500/893] | Loss: 0.0000
+Epoch [50], Step [600/893] | Loss: 0.0001
+Epoch [50], Step [700/893] | Loss: 0.0000
+Epoch [50], Step [800/893] | Loss: 0.0000
+🏆 EPOCH 50 COMPLETED | Avg Loss: 0.0003 | VAL CAR: 0.9999
+⭐ New Best Model Saved with CAR: 0.9999

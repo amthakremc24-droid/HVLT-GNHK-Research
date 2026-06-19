@@ -1,0 +1,5 @@
+Model: TPS+ResNet+GatedCNN(6L)+BiLSTM+Attn
+Checkpoint: saved_models/hybrid_combined4/best_accuracy.pth
+CAR: 0.8449 (84.49%)
+WAR: 0.6515 (65.15%)
+Samples: 9211

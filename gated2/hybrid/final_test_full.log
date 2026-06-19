@@ -1,0 +1,5 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/home/mca/anushri_research_paper/project/gated2/hybrid/final_evaluation_report.py", line 2, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
